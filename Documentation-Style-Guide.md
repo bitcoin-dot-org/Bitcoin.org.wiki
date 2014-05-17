@@ -110,7 +110,7 @@ program uses.
 Satoshis are the default unit of value.
 
 * *I sent him satoshis.*
-* *~I sent him bitcoins.~*
+* *~~I sent him bitcoins.~~*
 
 ### Punctuation
 
@@ -211,4 +211,3 @@ you may want to try using it for consistency.  If you need help creating
 a Graphviz image, <dave@dtrt.org> is the resident expert.
 
 For more information, please see `img/dev/README`.
-
