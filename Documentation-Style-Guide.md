@@ -1,4 +1,8 @@
-## General notes
+This style guide helps keep the Bitcoin.org developer documentation
+consistent. It is a series of guidelines, with some parts being
+mandatory and other parts being only advisory. You do not need to read
+it before contributing---the people reviewing your pull request will let
+you know if you break any important rules.
 
 For all style matters not explicitly covered in this guide, the authority is the Chicago Manual of Style, 16th Edition.
 
@@ -8,7 +12,12 @@ Readers will primarily use this guide to build applications that use Bitcoin tra
 
 Readers will have read programming books before, so they will be prepared to skim over sections of examples and technical data during their first read, and will return to those sections of the guide when they need those details for implementation.
 
-Readers are not expected to be an expert in any system used by Bitcoin, such as cryptographic hashing, cryptographic signing, peer-to-peer networking, stack programming, remote procedure calls, or [other things I haven't thought of yet]. However, readers will get bored if they do know about these things and must read a lengthy description of them, so brief descriptions or easy skimming should be emphasized.
+Readers are not expected to be an expert in any system used by Bitcoin,
+such as cryptographic hashing, cryptographic signing, peer-to-peer
+networking, stack programming, remote procedure calls, etc. However,
+readers who do know about these things will get bored if they must read
+a lengthy description of them, so brief descriptions or easy skimming
+should be emphasized.
 
 Finally, readers are expected to be motivated to learn, so they do not need to be entertained or otherwise motivated to keep reading; it is enough to give them the facts as quickly as possible.
 
@@ -44,12 +53,64 @@ d84cac00286bee0000000043410411db93e1dcdb8a016b49840f8c53bc1eb68a\
 
 ## Style
 
+## First Paragraphs
+
+The first paragraph of an header-level-2 (h2) section in the developer
+guide should briefly describe the topic.  Subsections do not need to
+follow this format, but it wouldn't hurt.
+
+## Linking
+
+All links should use Markdown-style reference links, with the reference
+definition being placed in the `_includes/references.md` file.  For
+example:
+
+~~~
+My favorite Bitcoin library is [bitcoinj].
+~~~
+
+In the references.md file:
+
+~~~
+[bitcoinj]: http://bitcoinj.org/
+~~~
+
+**Autocrossref** is the tool we use to automatically add cross-reference
+style links. A definition link is created using Markdown reference-style
+links using Kramdown IAL attribute definitions defining an id starting with
+"term-" and a class of "term". For example: `[block
+chain][]{:#term-block-chain}{:.term}`.  The link must also be added to
+the references.md file using the above syntax and to the
+_autocrossref.yaml file using the style described therewithin.
+
+## Hex
+
+Hexadecimal byte strings should always be prefixed by "0x" and should be
+in lowercase.  They should otherwise be treated like regular words, such
+as adding punctuation after them.  For example: 0x0123456789abcdef.
+The should not be put inside `code` spans or blocks unless representing
+literal program input or output.
+
+Long hex strings may be broken apart on byte boundaries to improve
+readability.  For example: 0x0123 4567 89ab cdef.
+
+Exception: program output or input should be in whatever format the
+program uses.
+
+
 ### References
 
 **Internal Figures**: Figures included within the text shall be referred to by their relative position.  This is so the inclusion of a new figure, or the deletion of an old figure, does not force the re-numbering of all other figures and figure references.
 
 * *The figure above shows the block chain*.
 * *~~Figure 1 shows the block chain~~*.
+
+### Default Unit Of Value: Satoshis
+
+Satoshis are the default unit of value.
+
+* *I sent him satoshis.*
+* *~I sent him bitcoins.~*
 
 ### Punctuation
 
@@ -64,11 +125,18 @@ In these cases, "double-spend" is an adjective that modifies the word that follo
 * *Criminals may attempt to double spend bitcoins to avoid payment*.
 * *The Bitcoin protocol provides a confidence score as a guide to protect against double spends*. 
 
-**Dashes**: Em dashes should be written as three hyphens --- as in this example --- with a space on either side.  En dashes (which show ranges of values, such as 1--10) should be written as two hyphens with no surrounding spaces.  Intra-word or connective hyphens should, of course, be written without any surrounding spaces.
+**Dashes**: Em dashes should be written as three hyphens---as in this
+example---without surrounding spaces. En dashes (which show ranges of
+values, such as 1--10) should be written as two hyphens with no
+surrounding spaces. Intra-word or connective hyphens should, of course,
+be written without any surrounding spaces.
 
 **Periods**: One space after periods at the end of a sentence in pre-formatted text.  (This does not apply in Markdown or HTML text files.)
 
-* "Every major style guide -- including the Modern Language Association Style Manual and the Chicago Manual of Style -- prescribes a single space after a period." -- Farhad Manjoo, Slate, http://www.slate.com/articles/technology/technology/2011/01/space_invaders.html
+* "Every major style guide---including the Modern Language Association
+  Style Manual and the Chicago Manual of Style---prescribes a single
+  space after a period." ---Farhad Manjoo, Slate,
+  http://www.slate.com/articles/technology/technology/2011/01/space_invaders.html
 
 ## Glossary
 
@@ -101,7 +169,7 @@ When referring to the part of a transaction input which is returned to the spend
 
 * *I spent the change transaction*.
 * *Always use a new public key for your change output*.
-* *You can resent change back to the same address*.
+* *You can resend change back to the same address*.
 
 ### Key pair
 
@@ -113,7 +181,7 @@ Two words.  Ordinary capitalization.
 
 Avoid using “money” when referring to bitcoin.  Use “bitcoin,” “millibit,” “satoshi,” or some other sub-bitcoin unit instead. 
 
-* *Bitcoin transactions send ~~money~~ bitcoins*.
+* *Bitcoin transactions send ~~money~~ satoshis*.
 
 ### ScriptSig/RedeemScript (scriptSig/redeemScript)
 
@@ -134,3 +202,13 @@ One word. Ordinary capitalization. Noun, but can be turned into a verb (timestam
 
 * *The timestamp showed that Gupta's transaction occurred before Smith's*.
 * *The block chain provides a timestamped record of all confirmed transactions*.
+
+## Images
+
+As of 2014-05-17, all illustrations for the developer guide were created
+with Graphviz tools (namely `dot`).  Using Graphvis is not required, but
+you may want to try using it for consistency.  If you need help creating
+a Graphviz image, <dave@dtrt.org> is the resident expert.
+
+For more information, please see `img/dev/README`.
+
