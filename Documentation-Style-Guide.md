@@ -72,7 +72,7 @@ My favorite Bitcoin library is [bitcoinj].
 In the references.md file:
 
 ~~~
-[bitcoinj]: http://bitcoinj.org/
+    [bitcoinj]: http://bitcoinj.org/
 ~~~
 
 **Autocrossref** is the tool we use to automatically add cross-reference
