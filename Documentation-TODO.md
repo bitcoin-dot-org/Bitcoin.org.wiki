@@ -11,20 +11,28 @@
     * [ ] Describe regtest mode
 
 
+### Good Content For New Writers
+
+To help contribute to the Bitcoin.org documentation, you can write about
+one of the following topics pre-vetted by the [mailing list][].  To
+claim a topic, move it to the Being Made Now section above.  Make sure
+you also read the contributing [readme][], and feel free to ask any
+questions on the mailing list.
+
+* [ ] Multisig wallets like GreenAddress.it
+* [ ] Hardware wallets like Trezor
+* [ ] Assurance contracts such as those created by [Lighthouse](http://blog.vinumeris.com/2014/05/17/lighthouse/)
+
 
 ### New Content Proposals
 
-Please use this section to suggest content to be written for future versions of the developer guide or the developer reference.  (Or the forthcoming developer cookbook/developer examples/or whatever we name it.)  Major suggestions or proposals to make large changes to any of the documentation should be discussed on the [mailing list](https://groups.google.com/forum/#!forum/bitcoin-documentation).
+Please use this section to suggest content to be written for future versions of the developer guide or the developer reference.  (Or the forthcoming developer cookbook/developer examples/or whatever we name it.)  Major suggestions or proposals to make large changes to any of the documentation should be discussed on the [mailing list][].
+
 
 ~~~
 * [ ] <proposal> @<proposer>
 ~~~
 
-* [ ] Multisig wallets (hardware like Trezor or Software like GreenAddress.it) @harding
-* [ ] Threshold signatures (alternative multisig) @harding
-* [ ] Stealth addresses @harding
-* [ ] Assurance contracts @harding
-* [ ] Generating transactions with RPCs walkthrough @harding 
 * [ ] Add a section about handling bitcoin values. @gmaxwell says: "you do NOT want to handle them as floats [and] you often don't want to handle them as doubles. Use of floats can produce weird results due to rounding, [so] it's best to use 64 bit integers. (The RPC has special formating that always displays the trailing zeros.) A lot of people making bitcoin software make the mistake of using whatever random floating point values they have handy and then really bad things happen.
 
 
@@ -32,3 +40,18 @@ Please use this section to suggest content to be written for future versions of 
 
 * [ ] Point out that P2SH addresses start with a "3", and point out that the bitcoind create/addmultisig creates these style of addresses.
 * [ ] Provide [anchor link affordance](https://github.com/saivann/bitcoin.org/issues/62) @saivann
+
+
+### Someday Content
+
+Content which participants on the mailing list have decided to avoid
+writing about in depth until an implementation (preferably open source),
+a BIP, or (best of all) both are available. However, a short description
+linking to an off-site discussion would be fine.
+
+* [ ] Threshold signatures (alternative multisig)
+* [ ] Stealth addresses
+
+
+[mailing list]: https://groups.google.com/forum/#!forum/bitcoin-documentation
+[readme]: https://github.com/bitcoin/bitcoin.org#how-to-participate
