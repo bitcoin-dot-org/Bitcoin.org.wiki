@@ -8,6 +8,7 @@
 ~~~
 
 * [ ] @harding 2014-06-01: Generating transactions with RPCs walkthrough.
+    * [ ] Describe regtest mode
 
 
 
