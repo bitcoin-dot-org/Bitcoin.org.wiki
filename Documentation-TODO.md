@@ -8,6 +8,8 @@ Please use this wiki page to suggest content to be written for future versions o
 * [ ] Stealth addresses @harding
 * [ ] Assurance contracts @harding
 * [ ] Generating transactions with RPCs walkthrough @harding 
+* [ ] Add a section about handling bitcoin values. @gmaxwell says: "you do NOT want to handle them as floats [and] you often don't want to handle them as doubles. Use of floats can produce weird results due to rounding, [so] it's best to use 64 bit integers. (The RPC has special formating that always displays the trailing zeros.) A lot of people making bitcoin software make the mistake of using whatever random floating point values they have handy and then really bad things happen.
+
 
 ### Improvements
 
