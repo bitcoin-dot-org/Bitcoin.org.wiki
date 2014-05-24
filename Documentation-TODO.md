@@ -34,6 +34,7 @@ Please use this section to suggest content to be written for future versions of 
 ~~~
 
 * [ ] Add a section about handling bitcoin values. @gmaxwell says: "you do NOT want to handle them as floats [and] you often don't want to handle them as doubles. Use of floats can produce weird results due to rounding, [so] it's best to use 64 bit integers. (The RPC has special formating that always displays the trailing zeros.) A lot of people making bitcoin software make the mistake of using whatever random floating point values they have handy and then really bad things happen.
+* [ ] Describe the memory pool.  May require one section for the Guide and another section for the Reference. @harding
 
 
 ## Improvements To Existing Content
