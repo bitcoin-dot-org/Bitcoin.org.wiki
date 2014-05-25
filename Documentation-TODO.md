@@ -41,7 +41,6 @@ Please use this section to suggest content to be written for future versions of 
 ## Improvements To Existing Content
 
 * [ ] Point out that P2SH addresses start with a "3", and point out that the bitcoind create/addmultisig creates these style of addresses.
-* [ ] Provide [anchor link affordance](https://github.com/saivann/bitcoin.org/issues/62) @saivann
 
 
 ### Someday Content
