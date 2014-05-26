@@ -51,6 +51,19 @@ d84cac00286bee0000000043410411db93e1dcdb8a016b49840f8c53bc1eb68a\
 64f9d4c03f999b8643f656b412a3ac00000000
 ~~~
 
+When long code blocks are broken up to allow explanations in HTML paragraphs, the code fragment should come before the explanation.   For example:
+
+~~~
+> echo "Hello, World!"
+~~~
+
+Although the command above works in POSIX shell, it doesn't work as expected in the bash shell because the `!` (bang) character has special meaning.
+
+~~~
+> echo 'Hello, World!'
+~~~~
+
+When the bang character is used, it should be escaped or placed in single quotes to ensure it is interpreted literally.
 ## Style
 
 ## First Paragraphs
