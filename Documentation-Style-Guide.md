@@ -51,7 +51,7 @@ d84cac00286bee0000000043410411db93e1dcdb8a016b49840f8c53bc1eb68a\
 64f9d4c03f999b8643f656b412a3ac00000000
 ~~~
 
-When long code blocks are broken up to allow explanations in HTML paragraphs, the code fragment should come before the explanation.   For example:
+**Code Before Descriptions:** when long code blocks are broken up to allow explanations in HTML paragraphs, the code fragment should come before the explanation.   For example:
 
 ~~~
 > echo "Hello, World!"
