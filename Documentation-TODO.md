@@ -8,7 +8,11 @@
 ~~~
 
 * [ ] @harding 2014-06-01: Generating transactions with RPCs walkthrough.
-    * [ ] Describe regtest mode
+    * [x] Describe regtest mode
+    * [x] Write generating transactions text
+    * [x] Create new developer examples page
+    * [ ] Add Payment Protocol example to examples page
+        * [ ] Revise text in guide where Payment Protocol example used to be
 
 
 ### Good Content For New Writers
