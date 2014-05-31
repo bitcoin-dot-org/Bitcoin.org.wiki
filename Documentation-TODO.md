@@ -26,6 +26,7 @@ questions on the mailing list.
 * [ ] Multisig wallets like GreenAddress.it
 * [ ] Hardware wallets like Trezor
 * [ ] Assurance contracts such as those created by [Lighthouse](http://blog.vinumeris.com/2014/05/17/lighthouse/)
+    * [ ] Mention that the recipients of assurance contracts can pay to their own contract to guarantee that they meet their goal and receive the funds.
 
 
 ### New Content Proposals
