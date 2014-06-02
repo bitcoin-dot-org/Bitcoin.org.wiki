@@ -7,12 +7,13 @@
     * <subtask>
 ~~~
 
-* [ ] @harding 2014-06-01: Generating transactions with RPCs walkthrough.
+* [x] @harding 2014-06-01: Generating transactions with RPCs walkthrough.
     * [x] Describe regtest mode
     * [x] Write generating transactions text
     * [x] Create new developer examples page
-    * [ ] Add Payment Protocol example to examples page
-        * [ ] Revise text in guide where Payment Protocol example used to be
+    * [x] Add Payment Protocol example to examples page
+        * [x] Revise text in guide where Payment Protocol example used to be
+* [ ] @harding 2014-06-09: describe hardware wallets such as Trezor
 
 
 ### Good Content For New Writers
@@ -24,7 +25,7 @@ you also read the contributing [readme][], and feel free to ask any
 questions on the mailing list.
 
 * [ ] Multisig wallets like GreenAddress.it
-* [ ] Hardware wallets like Trezor
+* [x] Hardware wallets like Trezor
 * [ ] Assurance contracts such as those created by [Lighthouse](http://blog.vinumeris.com/2014/05/17/lighthouse/)
     * [ ] Mention that the recipients of assurance contracts can pay to their own contract to guarantee that they meet their goal and receive the funds.
 
