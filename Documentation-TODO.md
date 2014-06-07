@@ -59,6 +59,13 @@ linking to an off-site discussion would be fine.
 * [ ] Threshold signatures (alternative multisig)
 * [ ] Stealth addresses
 
+### Recurring Todos
+
+As long as new content is being actively added to the guide, some tasks will need to be repeated on occasion.
+
+* [ ] Add autocrossref and manual cross-reference links from older content to recently-added content. (Last done 2014-05-01)
+* [ ] Re-read documentation looking for inconsistencies in terminology, style, etc.  Be sure to also check illustrations.  (Last done 2014-05-09)
+
 
 [mailing list]: https://groups.google.com/forum/#!forum/bitcoin-documentation
 [readme]: https://github.com/bitcoin/bitcoin.org#how-to-participate
