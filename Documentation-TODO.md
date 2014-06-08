@@ -43,6 +43,11 @@ Please use this section to suggest content to be written for future versions of 
 * [ ] Add a section about handling bitcoin values. @gmaxwell says: "you do NOT want to handle them as floats [and] you often don't want to handle them as doubles. Use of floats can produce weird results due to rounding, [so] it's best to use 64 bit integers. (The RPC has special formating that always displays the trailing zeros.) A lot of people making bitcoin software make the mistake of using whatever random floating point values they have handy and then really bad things happen.
 * [x] Describe the memory pool.  May require one section for the Guide and another section for the Reference. @harding
 * [ ] Either add a section or find a document to link to about the basics of public key cryptography. @harding
+* [ ] Add a subsection to contracts about fidelity bonds @harding
+* [ ] How to run multiple nodes in regtest mode (see examples in qa/rpc-tests/) @harding
+* [ ] Examples: how to parse a rawtransaction into its part (see code in Electrum or find some MIT-licensed code) @harding
+* [ ] Examples: create a micropayment channel using bitcoinj @harding
+
 
 
 ## Improvements To Existing Content
