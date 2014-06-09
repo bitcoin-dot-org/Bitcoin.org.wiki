@@ -196,6 +196,11 @@ Avoid using “money” when referring to bitcoin.  Use “bitcoin,” “millib
 
 * *Bitcoin transactions send ~~money~~ satoshis*.
 
+
+### PaymentRequest, PaymentDetails, Payment, PaymentACK
+
+Messages belonging to the payment protocol.  Should always be capitalized and single words with camelCase as necessary.  When not too distracting, they should be followed by the word "message", as in "PaymentRequest message".  In particular, "Payment" should almost always be followed by "message" to disambiguate it from generic payments.
+
 ### ScriptSig/RedeemScript (scriptSig/redeemScript)
 
 The scriptSig part of a transaction input or the redeemScript part of a scriptSig.  First letter follows common-noun capitalization rules; second S is always capitalized.  (This looks ugly and I (Harding) don’t like it, but I like the alternatives less.  I’m open to suggestions for improvement.)
