@@ -47,6 +47,7 @@ Please use this section to suggest content to be written for future versions of 
 * [ ] How to run multiple nodes in regtest mode (see examples in qa/rpc-tests/) @harding
 * [ ] Examples: how to parse a rawtransaction into its part (see code in Electrum or find some MIT-licensed code) @harding
 * [ ] Examples: create a micropayment channel using bitcoinj @harding
+* [ ] Examples: extend BIP70 example to handle receiving a Payment message and sending a PaymentACK message.
 
 
 
