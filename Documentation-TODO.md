@@ -15,6 +15,7 @@
         * [x] Revise text in guide where Payment Protocol example used to be
 * [x] @harding 2014-06-09: describe hardware wallets such as Trezor
 * [ ] @harding 2014-06-14: describe the memory pool
+* [ ] @saivann 2014-06-12: create a "testing application" subsection (regtest / testnet)
 
 
 ### Good Content For New Writers
