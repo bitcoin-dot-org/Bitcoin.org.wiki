@@ -161,7 +161,7 @@ be written without any surrounding spaces.
 2. Capitalized when referring to something related to bitcoin that's *not* value. In these cases, treat it as if it's a proper name.
    * *I was 28 when I became involved in the Bitcoin community*.
    * *The Bitcoin white paper was a wake-up call*.
-   * *The blockchain provides Bitcoin's ledger*.
+   * *The block chain provides Bitcoin's ledger*.
 3. Pluralized in normal fashion.
    * *I spent 0.05 bitcoins at the restaurant*.
    * *I have 3 bitcoins in my wallet*.
