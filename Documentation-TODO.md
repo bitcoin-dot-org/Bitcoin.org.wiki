@@ -30,6 +30,7 @@ questions on the mailing list.
 * [x] Hardware wallets like Trezor
 * [ ] Assurance contracts such as those created by [Lighthouse](http://blog.vinumeris.com/2014/05/17/lighthouse/)
     * [ ] Mention that the recipients of assurance contracts can pay to their own contract to guarantee that they meet their goal and receive the funds.
+* [ ] Go through 0.9.1 release notes (and maybe the diff) and update the docs with the changes.  Specifically, the new RPCs need to be documented and the RPCs which the notes say will be deprecated should be marked as such in the docs.
 
 
 ### New Content Proposals
