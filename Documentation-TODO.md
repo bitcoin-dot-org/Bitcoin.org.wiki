@@ -16,6 +16,7 @@
 * [x] @harding 2014-06-09: describe hardware wallets such as Trezor
 * [x] @harding 2014-06-14: describe the memory pool
 * [x] @saivann 2014-06-12: create a "testing application" subsection (regtest / testnet)
+* [ ] @harding 2014-08-10 Go through 0.9.1 release notes (and maybe the diff) and update the docs with the changes.  Specifically, the new RPCs need to be documented and the RPCs which the notes say will be deprecated should be marked as such in the docs.
 
 
 ### Good Content For New Writers
@@ -30,7 +31,8 @@ questions on the mailing list.
 * [x] Hardware wallets like Trezor
 * [ ] Assurance contracts such as those created by [Lighthouse](http://blog.vinumeris.com/2014/05/17/lighthouse/)
     * [ ] Mention that the recipients of assurance contracts can pay to their own contract to guarantee that they meet their goal and receive the funds.
-* [ ] Go through 0.9.1 release notes (and maybe the diff) and update the docs with the changes.  Specifically, the new RPCs need to be documented and the RPCs which the notes say will be deprecated should be marked as such in the docs.
+* [ ] Prepare documentation for floating fees currently in the main branch and scheduled for the 0.10 release.
+
 
 
 ### New Content Proposals
