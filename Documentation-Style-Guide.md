@@ -4,7 +4,9 @@ mandatory and other parts being only advisory. You do not need to read
 it before contributing---the people reviewing your pull request will let
 you know if you break any important rules.
 
-For all style matters not explicitly covered in this guide, the authority is the Chicago Manual of Style, 16th Edition.
+For all style matters not explicitly covered in this guide, the authority is the 
+[Wikipedia Manual Of
+Style](http://en.wikipedia.org/wiki/Wikipedia%3aManual_of_Style).
 
 ## Audience Description
 
@@ -51,6 +53,12 @@ d84cac00286bee0000000043410411db93e1dcdb8a016b49840f8c53bc1eb68a\
 64f9d4c03f999b8643f656b412a3ac00000000
 ~~~
 
+@harding tries to wrap lines after the 64th character, as shown in the
+example above.  However, lines of up to 76 characters seem to render
+correctly in the current layout, so longer lines are tolerable.  When
+possible, editors should try to format code so that the bottom scrollbar
+doesn't appear in the code block.
+
 **Code Before Descriptions:** when long code blocks are broken up to allow explanations in HTML paragraphs, the code fragment should come before the explanation.   For example:
 
 ~~~
@@ -64,15 +72,39 @@ Although the command above works in POSIX shell, it doesn't work as expected in 
 ~~~~
 
 When the bang character is used, it should be escaped or placed in single quotes to ensure it is interpreted literally.
+
+*References:* the shortening and spliting conventions were discussed in [an old pull
+request](https://github.com/saivann/bitcoin.org/pull/11).  Placing code
+before descriptions was discussed in another [old pull
+request](https://github.com/saivann/bitcoin.org/pull/74).
+
 ## Style
 
-## First Paragraphs
+### Capitalization In Headings, Subheads, Captions, And Abbreviation Expansions
+
+The first letter of each word in headings, subheadings, captions, and
+abbreviation expansions should be capitalized---this includes
+prepositions.
+
+* Heading/Subhead: "Capitalization In Headings, [...]"
+* Captions: "Some Of The Data Signed By Default"
+* Abbreviation Expansions: "Pay To PubKey Hash (P2PKH)"
+
+*References: this style was used without discussion since the first
+section of the guide was written and is currently being used to avoid
+a major revision for a minor issue.  Some discussion was held in [pull
+request
+#589](https://github.com/bitcoin/bitcoin.org/pull/589#discussion-diff-18306278),
+but a real discussion should be held about changing this before any
+major revision of the docs.
+
+### First Paragraphs
 
 The first paragraph of an header-level-2 (h2) section in the developer
 guide should briefly describe the topic.  Subsections do not need to
 follow this format, but it wouldn't hurt.
 
-## Linking
+### Linking
 
 All links should use Markdown-style reference links, with the reference
 definition being placed in the `_includes/references.md` file.  For
@@ -96,7 +128,7 @@ chain][]{:#term-block-chain}{:.term}`.  The link must also be added to
 the references.md file using the above syntax and to the
 _autocrossref.yaml file using the style described therewithin.
 
-## Hex
+### Hex
 
 Hexadecimal byte strings should always be prefixed by "0x" and should be
 in lowercase.  They should otherwise be treated like regular words, such
@@ -124,6 +156,9 @@ Satoshis are the default unit of value.
 
 * *I sent him satoshis.*
 * *~~I sent him bitcoins.~~*
+
+*References:* this was discussed in depth in [issue
+#20](https://github.com/saivann/bitcoin.org/issues/20).
 
 ### Punctuation
 
@@ -155,7 +190,8 @@ be written without any surrounding spaces.
 
 ### Bitcoin 
 
-1. Not capitalized when referring to value or currency. Follow the same rules as for "dollar" and "yen".
+1. Not capitalized when referring to value or currency. (But satoshi
+should be used instead---see Default Unit Of Value section above.)  Follow the same rules as for "dollar" and "yen".
    * *I spent 0.05 bitcoins at the restaurant*.
    * *I love the feeling of bitcoins in my pocket*.
 2. Capitalized when referring to something related to bitcoin that's *not* value. In these cases, treat it as if it's a proper name.
@@ -175,6 +211,10 @@ Two words. Ordinary capitalization.
 
 * *The block chain provides bitcoin’s ledger*.
 * *His actions corrupted the block chain*.
+
+*References:* most recent significant discussion was in a
+[bitcoin-documentation mailing list
+thread](https://groups.google.com/forum/#!topic/bitcoin-documentation/D9aqm8uDQG0).
 
 ### Change [output|transaction]
 
@@ -201,18 +241,24 @@ Avoid using “money” when referring to bitcoin.  Use “bitcoin,” “millib
 
 Messages belonging to the payment protocol.  Should always be capitalized and single words with camelCase as necessary.  When not too distracting, they should be followed by the word "message", as in "PaymentRequest message".  In particular, "Payment" should almost always be followed by "message" to disambiguate it from generic payments.
 
-### ScriptSig/RedeemScript (scriptSig/redeemScript)
+### Pubbey, Signature, And Redeem Scripts
 
-The scriptSig part of a transaction input or the redeemScript part of a scriptSig.  First letter follows common-noun capitalization rules; second S is always capitalized.  (This looks ugly and I (Harding) don’t like it, but I like the alternatives less.  I’m open to suggestions for improvement.)
+The various script parts of transactions.  Pubkey is capitalized as a
+regular common noun (i.e., the K is not capitalized)---exception, when
+used in an abbreviation (i.e. P2PKH means Pay-To-PubKey-Hash).
 
-* *In a pay-to-pubkey-hash input, the scriptSig contains the signature and full public key*.
-* *In a pay-to-script-hash input, the scriptSig also contains the redeemScript*.
+* *Outputs include a pubkey script.*
+* *Inputs include a signature script or a coinbase.*
+* *P2SH outputs pay a hashed redeem script.*
 
-### Standard Transaction
+### Standard Transaction & IsStandard()
 
-A transaction which passes the bitcoind isStandard() test, indicating that it will be relayed or mined by default peers and miners.  Mainly Pay-To-PubkeyHash (P2PH) and Pay-To-ScriptHash (P2SH) transaction types.  Does not include genesis transactions.
+A transaction which passes the Bitcoin Core IsStandard() test, indicating that it will be relayed or mined by default peers and miners.  Mainly Pay-To-PubkeyHash (P2PH) and Pay-To-ScriptHash (P2SH) transaction types.  Does not include genesis transactions.
+IsStandard() always begins with a capital I, and always includes the
+trailing parenthensis.
 
 * *The first standard transaction appeared in block 170*.
+* *It passed the IsStandard() checks.*
 
 ### Timestamp
 
@@ -223,9 +269,14 @@ One word. Ordinary capitalization. Noun, but can be turned into a verb (timestam
 
 ## Images
 
-As of 2014-05-17, all illustrations for the developer guide were created
-with Graphviz tools (namely `dot`).  Using Graphvis is not required, but
-you may want to try using it for consistency.  If you need help creating
-a Graphviz image, <dave@dtrt.org> is the resident expert.
+Information about creating or changing illustrations can be found in
+[the image
+README](https://github.com/bitcoin/bitcoin.org/blob/master/img/dev/README).
 
-For more information, please see `img/dev/README`.
+SVG is the preferred file format for illustrations, but a corresponding
+PNG file with the same basename should be created.  Bitmap images should
+be in PNG unless a special file format is warranted.  All PNG images
+should be optimized by the command, `optipng -o7 <basename>.png`
+
+(Note: optipng overwrites your original image, so make sure you have a
+backup before running it.)
