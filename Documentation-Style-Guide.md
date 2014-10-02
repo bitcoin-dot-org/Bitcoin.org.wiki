@@ -73,7 +73,7 @@ Although the command above works in POSIX shell, it doesn't work as expected in 
 
 When the bang character is used, it should be escaped or placed in single quotes to ensure it is interpreted literally.
 
-*References:* the shortening and spliting conventions were discussed in [an old pull
+*References:* the shortening and spiting conventions were discussed in [an old pull
 request](https://github.com/saivann/bitcoin.org/pull/11).  Placing code
 before descriptions was discussed in another [old pull
 request](https://github.com/saivann/bitcoin.org/pull/74).
@@ -90,11 +90,10 @@ prepositions.
 * Captions: "Some Of The Data Signed By Default"
 * Abbreviation Expansions: "Pay To PubKey Hash (P2PKH)"
 
-*References: this style was used without discussion since the first
+*References:* this style was used without discussion since the first
 section of the guide was written and is currently being used to avoid
 a major revision for a minor issue.  Some discussion was held in [pull
-request
-#589](https://github.com/bitcoin/bitcoin.org/pull/589#discussion-diff-18306278),
+request #589](https://github.com/bitcoin/bitcoin.org/pull/589#discussion-diff-18306278),
 but a real discussion should be held about changing this before any
 major revision of the docs.
 
@@ -157,8 +156,7 @@ Satoshis are the default unit of value.
 * *I sent him satoshis.*
 * *~~I sent him bitcoins.~~*
 
-*References:* this was discussed in depth in [issue
-#20](https://github.com/saivann/bitcoin.org/issues/20).
+*References:* this was discussed in depth in [an old issue](https://github.com/saivann/bitcoin.org/issues/20).
 
 ### Punctuation
 
