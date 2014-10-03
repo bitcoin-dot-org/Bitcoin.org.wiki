@@ -23,6 +23,8 @@ should be emphasized.
 
 Finally, readers are expected to be motivated to learn, so they do not need to be entertained or otherwise motivated to keep reading; it is enough to give them the facts as quickly as possible.
 
+*References:* The audience description was [discussed on the mailing list](https://groups.google.com/forum/#!topic/bitcoin-documentation/usWfAprZjwA).
+
 ## Code formatting
 
 To make this document easier to read, text inside code blocks should be modified as follows:
@@ -222,11 +224,28 @@ When referring to the part of a transaction input which is returned to the spend
 * *Always use a new public key for your change output*.
 * *You can resend change back to the same address*.
 
+### Coinbase Transaction (Not Generation Transaction)
+
+Use "coinbase transaction" instead of "generation transaction" to describe the first transaction in a block.
+
+* *The coinbase transaction must claim the block subsidy and transaction fees.*
+* ~*Pool miners are often paid in generation transactions.*~
+
+*References:* 10 March 2014 email discussion between @saivann, @tgeller, @mikehearn, and @harding prior to bitcoin-documentation mailing list, and a later discussion on [pull #589](https://github.com/bitcoin/bitcoin.org/pull/589#discussion_r18310622).
+
 ### Key pair
 
 Two words.  Ordinary capitalization.
 
 * *A private key and a public are the two parts of a key pair*.
+
+### Merkle [Tree|Root|Leaf|Branch|Link]
+
+Although named after Ralph Merkle, merkle tree elements are treated as common nouns.
+
+* *A block header includes a merkle root.*
+
+*References:* discussed on [pull #589](https://github.com/bitcoin/bitcoin.org/pull/589#discussion-diff-18305822)
 
 ### Money
 
@@ -239,7 +258,7 @@ Avoid using “money” when referring to bitcoin.  Use “bitcoin,” “millib
 
 Messages belonging to the payment protocol.  Should always be capitalized and single words with camelCase as necessary.  When not too distracting, they should be followed by the word "message", as in "PaymentRequest message".  In particular, "Payment" should almost always be followed by "message" to disambiguate it from generic payments.
 
-### Pubbey, Signature, And Redeem Scripts
+### Pubkey, Signature, And Redeem Scripts
 
 The various script parts of transactions.  Pubkey is capitalized as a
 regular common noun (i.e., the K is not capitalized)---exception, when
@@ -248,6 +267,18 @@ used in an abbreviation (i.e. P2PKH means Pay-To-PubKey-Hash).
 * *Outputs include a pubkey script.*
 * *Inputs include a signature script or a coinbase.*
 * *P2SH outputs pay a hashed redeem script.*
+
+*References:* extensively discussed in pulls [#563](https://github.com/bitcoin/bitcoin.org/pull/563) and [#566](https://github.com/bitcoin/bitcoin.org/pull/566).
+
+### Stale Block (Not Orphan Or Orphan Block)
+
+Blocks which are not part of the most difficult (best) block chain shall be called stale blocks to avoid confusion with true orphan blocks that don't have a known parent block.  Accordingly, forms of "orphan" shall not be used as a verb.
+
+* *After the reorg, it became a stale block.*
+* ~*Because of propagation delays, miners produce one to two orphan blocks a week.*~
+* ~*The 0.8.0 blocks were orphaned by the 0.7.x chain.*~
+
+*References:* discussed on [pull #589](https://github.com/bitcoin/bitcoin.org/pull/589#discussion_r18310486).
 
 ### Standard Transaction & IsStandard()
 
