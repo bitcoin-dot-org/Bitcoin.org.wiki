@@ -7,16 +7,21 @@
     * <subtask>
 ~~~
 
-* [x] @harding 2014-06-01: Generating transactions with RPCs walkthrough.
-    * [x] Describe regtest mode
-    * [x] Write generating transactions text
-    * [x] Create new developer examples page
-    * [x] Add Payment Protocol example to examples page
-        * [x] Revise text in guide where Payment Protocol example used to be
-* [x] @harding 2014-06-09: describe hardware wallets such as Trezor
-* [x] @harding 2014-06-14: describe the memory pool
-* [x] @saivann 2014-06-12: create a "testing application" subsection (regtest / testnet)
-* [ ] @harding 2014-08-10 Go through 0.9.1 release notes (and maybe the diff) and update the docs with the changes.  Specifically, the new RPCs need to be documented and the RPCs which the notes say will be deprecated should be marked as such in the docs.
+* [ ] @harding 2014-10-26: Expand P2P Networking & Operating Modes sections.
+
+#### Changes For Bitcoin Core 0.10
+
+*Expected release date: ~January 2015.*
+
+Thread: https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg06395.html
+
+* [ ] **Throughly document BIP62 changes.  See pulls #5134, #5065**
+* [ ] Maybe mention headers first and autoprune.  See [pull #4701](https://github.com/bitcoin/bitcoin/pull/4701)
+* [ ] Update `submitblock` RPC with new reject reasons.  See pull #3727
+* [ ] Maybe update `getblocktemplate` with proposal support.  See pull #1816
+* [ ] If pull #5077 or #5075 get merged, update `OP_RETURN` description
+* [ ] **Describing floating fees. See pulls [#3959](https://github.com/bitcoin/bitcoin/pull/3959) and [#4250](https://github.com/bitcoin/bitcoin/pull/4250)**
+* [ ] Describe the HTTP REST interface in the API doc.  See pull #2844
 
 
 ### Good Content For New Writers
