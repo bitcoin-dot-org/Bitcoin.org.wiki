@@ -186,6 +186,12 @@ be written without any surrounding spaces.
   space after a period." ---Farhad Manjoo, Slate,
   http://www.slate.com/articles/technology/technology/2011/01/space_invaders.html
 
+### CamelCase Terms
+
+Within regular text, treat camelCase terms as common nouns by using a lowercase first letter when not at the start of a sentence.  If used in literal code, use uppercase `CamelCase` as appropriate.
+
+We do not have a rule for when to use a camelCase term or when to break apart the camel case into separate words.
+
 ## Glossary
 
 ### Bitcoin 
