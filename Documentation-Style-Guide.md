@@ -222,6 +222,13 @@ Two words. Ordinary capitalization.
 [bitcoin-documentation mailing list
 thread](https://groups.google.com/forum/#!topic/bitcoin-documentation/D9aqm8uDQG0).
 
+### Bloom Filter
+
+Although named after Burton Howard Bloom, bloom filter shall be treated as a common noun.
+
+* *Filterload loads a bloom filter.*
+* *~~Filteradd adds a data element to a Bloom filter.~~*
+
 ### Change [output|transaction]
 
 When referring to the part of a transaction input which is returned to the spender, “change”, try to use it with a clarifying modifier (as seen in the examples below) so the word doesn’t get confused with the regular English verb and noun words, change.
