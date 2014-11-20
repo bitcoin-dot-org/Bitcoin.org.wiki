@@ -57,6 +57,7 @@ Please use this section to suggest content to be written for future versions of 
 * [ ] Examples: how to parse a rawtransaction into its part (see code in Electrum or find some MIT-licensed code) @harding
 * [ ] Examples: create a micropayment channel using bitcoinj @harding
 * [ ] Examples: extend BIP70 example to handle receiving a Payment message and sending a PaymentACK message.
+* [ ] Describe how an organization can setup a full node as a "border router" for communication with the full network and then use SPV nodes that connect to that router for managing wallets and other tasks.
 
 
 
