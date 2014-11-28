@@ -23,6 +23,7 @@ Thread: https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/m
 * [ ] If pull #5077 or #5075 get merged, update `OP_RETURN` description
 * [ ] **Describing floating fees. See pulls [#3959](https://github.com/bitcoin/bitcoin/pull/3959) and [#4250](https://github.com/bitcoin/bitcoin/pull/4250)**
 * [ ] Describe the HTTP REST interface in the API doc.  See pull #2844
+* [ ] Describe floating fees
 
 
 ### Good Content For New Writers
