@@ -7,7 +7,7 @@
     * <subtask>
 ~~~
 
-* [ ] @harding 2014-10-26: Expand P2P Networking & Operating Modes sections.
+* [x] @harding 2014-10-26: Expand P2P Networking & Operating Modes sections. (DevRef sections expanded; work on DevGuide sections delayed until changes for Bitcoin Core 0.10 implemented.)
 
 #### Changes For Bitcoin Core 0.10
 
@@ -15,8 +15,9 @@
 
 Thread: https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg06395.html
 
-* [ ] **Throughly document BIP62 changes.  See pulls #5134, #5065**
-* [ ] Maybe mention headers first and autoprune.  See [pull #4701](https://github.com/bitcoin/bitcoin/pull/4701)
+* [ ] **Throughly document BIP62 changes.  See pulls #5134, #5065** (next on @harding's todo list)
+* [x] Describe headers first 
+* [ ] Describe autoprune if added.  See [pull #4701](https://github.com/bitcoin/bitcoin/pull/4701)
 * [ ] Update `submitblock` RPC with new reject reasons.  See pull #3727
 * [ ] Maybe update `getblocktemplate` with proposal support.  See pull #1816
 * [ ] If pull #5077 or #5075 get merged, update `OP_RETURN` description
