@@ -252,9 +252,9 @@ Two words.  Ordinary capitalization.
 
 * *A private key and a public are the two parts of a key pair*.
 
-### Merkleblock
+### Merkle Block
 
-One word even when not the name of the `merkleblock` message.  @harding initially wrote this as one-word merkleblock but he would like to discuss changing it to separate words someday.
+Two words when not the name of the `merkleblock` message.
 
 ### Merkle [Tree|Root|Leaf|Branch|Link]
 
