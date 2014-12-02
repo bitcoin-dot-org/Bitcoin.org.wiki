@@ -15,7 +15,6 @@
 
 Thread: https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg06395.html
 
-* [ ] **Throughly document BIP62 changes.  See pulls #5134, #5065** (next on @harding's todo list)
 * [x] Describe headers first 
 * [ ] Describe autoprune if added.  See [pull #4701](https://github.com/bitcoin/bitcoin/pull/4701)
 * [ ] Update `submitblock` RPC with new reject reasons.  See pull #3727
@@ -24,6 +23,7 @@ Thread: https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/m
 * [ ] **Describing floating fees. See pulls [#3959](https://github.com/bitcoin/bitcoin/pull/3959) and [#4250](https://github.com/bitcoin/bitcoin/pull/4250)**
 * [ ] Describe the HTTP REST interface in the API doc.  See pull #2844
 * [ ] Describe floating fees
+
 
 
 ### Good Content For New Writers
@@ -38,6 +38,7 @@ questions on the mailing list.
 * [x] Hardware wallets like Trezor
 * [ ] Assurance contracts such as those created by [Lighthouse](http://blog.vinumeris.com/2014/05/17/lighthouse/)
     * [ ] Mention that the recipients of assurance contracts can pay to their own contract to guarantee that they meet their goal and receive the funds.
+* [ ] Document BIP62 changes which will be soft fork introduced at some point in the future
 * [ ] Prepare documentation for floating fees currently in the main branch and scheduled for the 0.10 release.
 
 
