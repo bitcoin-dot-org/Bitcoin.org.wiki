@@ -23,6 +23,7 @@ Thread: https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/m
 * [ ] **Describing floating fees. See pulls [#3959](https://github.com/bitcoin/bitcoin/pull/3959) and [#4250](https://github.com/bitcoin/bitcoin/pull/4250)**
 * [ ] Describe the HTTP REST interface in the API doc.  See pull #2844
 * [ ] Describe floating fees
+* [ ] Mention new command `bitcoin-tx` or maybe fully document it
 
 
 
