@@ -24,6 +24,7 @@ Thread: https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/m
 * [ ] Describe the HTTP REST interface in the API doc.  See pull #2844
 * [ ] Describe floating fees
 * [ ] Mention new command `bitcoin-tx` or maybe fully document it
+* [ ] Describe watch-only
 
 
 
