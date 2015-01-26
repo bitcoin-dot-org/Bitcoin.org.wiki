@@ -16,15 +16,10 @@
 Thread: https://www.mail-archive.com/bitcoin-development@lists.sourceforge.net/msg06395.html
 
 * [x] Describe headers first 
-* [ ] Describe autoprune if added.  See [pull #4701](https://github.com/bitcoin/bitcoin/pull/4701)
-* [ ] Update `submitblock` RPC with new reject reasons.  See pull #3727
-* [ ] Maybe update `getblocktemplate` with proposal support.  See pull #1816
-* [ ] If pull #5077 or #5075 get merged, update `OP_RETURN` description
-* [ ] **Describing floating fees. See pulls [#3959](https://github.com/bitcoin/bitcoin/pull/3959) and [#4250](https://github.com/bitcoin/bitcoin/pull/4250)**
-* [ ] Describe the HTTP REST interface in the API doc.  See pull #2844
-* [ ] Describe floating fees
+* [x] **Describing floating fees. See pulls [#3959](https://github.com/bitcoin/bitcoin/pull/3959) and [#4250](https://github.com/bitcoin/bitcoin/pull/4250)**
+* [x] Describe the HTTP REST interface in the API doc.  See pull #2844
 * [ ] Mention new command `bitcoin-tx` or maybe fully document it
-* [ ] Describe watch-only
+* [x] Describe watch-only
 
 
 
@@ -63,6 +58,7 @@ Please use this section to suggest content to be written for future versions of 
 * [ ] Examples: create a micropayment channel using bitcoinj @harding
 * [ ] Examples: extend BIP70 example to handle receiving a Payment message and sending a PaymentACK message.
 * [ ] Describe how an organization can setup a full node as a "border router" for communication with the full network and then use SPV nodes that connect to that router for managing wallets and other tasks.
+* [ ] Describe DER encoding rules for signatures
 
 
 
