@@ -26,6 +26,13 @@ Time this week was spent:
 | 0.2   | [737](https://github.com/bitcoin/bitcoin.org/pull/737) | Wallets/CoinJar: quick review; stopped when blocking issue discovered
 | **16.1** | **Total** | **Total maintainer time spent this week**
 
+Some accomplishments:
+
+* During review of GreenBits wallet, discovered it would [accidentally download](https://github.com/bitcoin/bitcoin.org/pull/725#issuecomment-73322654) potentially gigabytes of extra information, allowing the wallet maintainer to fix the problem.
+* During review of Celery wallet, [suggested several security improvements](https://github.com/bitcoin/bitcoin.org/pull/730#issuecomment-74216629) such as rejecting weak passphrases (implemented now), additional authentication for spending (under discussion), and reminding the user to activate two-factor authentication (under discussion).
+* During review of CoinJar wallet, [discovered it does not support HTTP Strict Transport Security (HSTS)](https://github.com/bitcoin/bitcoin.org/pull/737), preventing us from adding a wallet that may allow man-in-the-middle attacks against users that don't constantly monitor whether they have an HTTPS connection.
+* [Added 70 new lines](https://github.com/bitcoin/bitcoin.org/pull/742/files) of text to README.md helping new volunteers get started with Bitcoin.org.
+
 Next weeks goals: continue to try to make volunteering easier by
 improving site docs, review remaining pending wallets, review [pending
 full node docs](https://github.com/bitcoin/bitcoin.org/pull/711) once 0.10.0 is released so that they can be
