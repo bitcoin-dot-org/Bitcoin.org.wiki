@@ -1,0 +1,35 @@
+This page provides weekly reports about time spent and goals
+accomplished by the current Bitcoin.org maintainer.
+New reports are normally add at end of day Friday.  Old reports may be
+edited to add PR/issue numbers when they become available.
+
+### 2014-02-07 To 2014-02-13
+
+*By interim maintainer Dave Harding, <dave@dtrt.org>*
+
+This week's goals: make volunteering easier by improving site docs,
+review pending wallets, and keep Bitcoin Core 0.10 release notes ready
+for merge.
+
+Time this week was spent:
+
+| Hours | PR/Issue | Description |
+|-------|----------|-------------|
+| 5.3   | [730](https://github.com/bitcoin/bitcoin.org/pull/730) | Wallets/Celery: review celery wallet for possible inclusion
+| 2.7   | [742](https://github.com/bitcoin/bitcoin.org/pull/742) | Site Docs: edit README.md to appeal for more volunteers
+| 2.6   | [664](https://github.com/bitcoin/bitcoin.org/pull/664) | Downloads: Update (several times) PR adding Bitcoin Core 0.10.0 to website
+| 2.0   | None | Email with contributors, both private and on [mailing list](https://groups.google.com/forum/#!topic/bitcoin-documentation/tqTMuvEQanY)
+| 1.5   | None Yet | Unfinished project to convert README.md into /en/site-documentation.md
+| 1.1   | None | Aborted project to split README into sections
+| 0.5   | None | Write this report
+| 0.2   | Several | Events: merge or close 7 event requests (issues)
+| 0.2   | [737](https://github.com/bitcoin/bitcoin.org/pull/737) | Wallets/CoinJar: quick review; stopped when blocking issue discovered
+| **16.1** | **Total** | **Total maintainer time spent this week**
+
+Next weeks goals: continue to try to make volunteering easier by
+improving site docs, review remaining pending wallets, review [pending
+full node docs](https://github.com/bitcoin/bitcoin.org/pull/711) once 0.10.0 is released so that they can be
+published.
+
+
+
