@@ -3,6 +3,52 @@ accomplished by the current Bitcoin.org maintainer.
 New reports are normally add at end of day Friday.  Old reports may be
 edited to add PR/issue numbers when they become available.
 
+### 2014-02-14 to 2014-02-20
+
+*By interim maintainer Dave Harding, <dave@dtrt.org>*
+
+This week's goals: continue to try to make volunteering easier by
+improving site docs, review remaining pending wallets, review [pending
+full node docs](https://github.com/bitcoin/bitcoin.org/pull/711) once 0.10.0 is released so that they can be
+published.
+
+Time this week was spent:
+
+| Hours | PR/Issue | Description |
+|-------|----------|-------------|
+| 13.4  | [751](https://github.com/bitcoin/bitcoin.org/pull/751)      | (Closed) Releases: Variablize Code For Bitcoin Core Releases
+| 4.5   | [758](https://github.com/bitcoin/bitcoin.org/pull/758)      | (Pending) Dev Docs: Add Inline Template Plugin And Use It For RPC/REST
+| 4.3   | [757](https://github.com/bitcoin/bitcoin.org/pull/757)      | (Closed) Dev Docs: Reformat RPC/REST Tables To 2 Lines Per Entry
+| 4.2   | [753](https://github.com/bitcoin/bitcoin.org/pull/753)      | (Pending) DON'T MERGE: Adding Psuedo-Type Info To RPC/REST JSON
+| 3.6   | None Yet | Unfinished project to convert README.md into /en/site-documentation.md
+| 0.7   | None     | Translation coordination on Transifex
+| 0.5   | [711](https://github.com/bitcoin/bitcoin.org/pull/711)      | (Pending) Add Basic "How To Run A Full Node" Page
+| 0.4   | None     | Emails re Bitcoin-Development mailing list
+| 0.4   | [664](https://github.com/bitcoin/bitcoin.org/pull/664)      | (Merged) Merge Bitcoin Core 0.10 Release
+| **32.0** | **Total** | **Total maintainer time spent this week**
+
+Some accomplishments:
+
+* Helped release 0.10.0 without any problems (special thanks to Saïvann
+  Carignan for fixing the torrent file at 03:00 EDT).
+
+* RPC docs were described as useful on Bitcoin-Development mailing list
+  by the OCaml-Bitcoin author, Dario Teixeira.
+
+* A section about headers-first block downloading was added to the
+  Developer Guide
+
+* Wallet selection criteria was discussed among several key
+  contributors, leading to a firm decision not to display
+  poor-performing wallets on the Choose Your Wallet page.
+
+Next week's goals: finish up README move/rewrite to help make
+volunteering easier, extract and PR the agreed-upon parts of #751,
+submit quarterly sponsorship report, review pending wallets.
+
+
+
+
 ### 2014-02-07 To 2014-02-13
 
 *By interim maintainer Dave Harding, <dave@dtrt.org>*
