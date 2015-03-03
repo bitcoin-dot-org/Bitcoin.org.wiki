@@ -3,6 +3,52 @@ accomplished by the current Bitcoin.org maintainer.
 New reports are normally add at end of day Friday.  Old reports may be
 edited to add PR/issue numbers when they become available.
 
+### 2014-02-21 to 2014-02-27
+
+This week's goals: finish up README move/rewrite to help make
+volunteering easier, extract and PR the agreed-upon parts of #751,
+submit quarterly sponsorship report, review pending wallets.
+
+| Hours | PR/Issue | Description |
+|-------|----------|-------------|
+| 1.8   | 764      | (Merged) Releases: Variablize Release Notes
+| 2.8   | 771      | (Merged) Backend: Test That Site Builds With Travis CI
+| 0.5   | 781      | (Pending) Add script used to build and update website
+| 2.0   | 778      | (Open) Volunteer Needed For Wallet Reviews [email discussions related to this]
+| 1.7   | 773      | (Open) QA: Site Build Problem Follow-Up
+| 1.5   | 776      | (Merged) QA: Simplify Comparison Between Local And Remote Site Files
+| 3.0   | 711, 762, 763, 768, 767, 765 | (Merged) Merge new full node page and deal with related issues via GitHub and [Reddit](http://www.reddit.com/r/Bitcoin/comments/2wvdko/new_page_on_bitcoinorg_running_a_full_node/)
+| 5.0   | None     | Start writing quarterly site report for Bitcoin Foundation
+| 1.0   | None     | Email with potential volunteers
+| 2.0   | Various  | Events, various small PRs/issues (time estimate)
+| **20.3** | **Total** | **Total maintainer time spent this week**
+
+Some accomplishments:
+
+* New full node page released, with 4,000 page views within four days
+  and at least 200 upvotes on Reddit with a 98% upvote ratio.
+
+* Travis CI implemented with the support of @theuni, @laanwj, and @sipa.
+  Almost immediately, it caused one contributor to fix a build problem
+  without anyone needing to tell him to.
+
+* Made RPC/REST tables built via YAML rather than extended Markdown
+  formatting for increased formatting flexibility, and made release
+  notes controlled by variables rather than file name for easier editing
+  and more flexibility.
+
+A failure:
+
+* Temporarily abandoned adding new wallets due to insufficient time.
+  However, pleas made for additional volunteers made through the GitHub
+  issue tracker, private email, and upcoming Quarterly Report.
+
+Next week's goals: finish up README move/rewrite to help make
+volunteering easier, submit quarterly sponsorship report, continue
+searching for new wallet volunteers, create new dev docs glossary.
+Also, if possible, look into making build system use bundler for all
+builds in a reasonably secure way.
+
 ### 2014-02-14 to 2014-02-20
 
 *By interim maintainer Dave Harding, <dave@dtrt.org>*
