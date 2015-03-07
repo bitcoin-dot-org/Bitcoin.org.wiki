@@ -3,6 +3,42 @@ accomplished by the current Bitcoin.org maintainer.
 New reports are normally add at end of day Friday.  Old reports may be
 edited to add PR/issue numbers when they become available.
 
+### 2014-02-28 to 2014-03-06
+
+*By interim maintainer Dave Harding, <dave@dtrt.org>*
+
+This week's goals: finish up README move/rewrite to help make
+volunteering easier, submit quarterly sponsorship report, continue
+searching for new wallet volunteers, create new dev docs glossary.
+Also, if possible, look into making build system use bundler for all
+builds in a reasonably secure way.
+
+| Hours | PR/Issue | Description |
+|-------|----------|-------------|
+| 12.4  | None yet | Code YAML-based glossary and autocrossref link generator (status: coding complete, unless bugs are discovered; currently converting old autoxref links to glossary entries)
+| 8.7   | 277      | (Open) Discuss removing web/cloud wallets (time includes replying to private emails)
+| 5.0   | None     | Finish writing quarterly site report for Bitcoin Foundation ([completed report PDF](https://github.com/harding/meta.bitcoin.org/raw/master/reports/bco-report-decjanfeb2015/bco-report-decjanfeb2015.pdf))
+| 2.0   | 778      | (Open) Find new wallet volunteers (time includes posting on Reddit [here](http://www.reddit.com/r/Bitcoin/comments/2y3xvc/bitcoinorg_volunteer_needed_for_wallet_reviews/cp62rqc) and replying to private email
+| 0.5   | Various  | Reply to and merge various issues and PRs (time estimated)
+| **28.6** | **Total** |  **Total maintainer time spent this week**
+
+Some accomplishments:
+
+* Published [quarterly
+  report](https://github.com/harding/meta.bitcoin.org/raw/master/reports/bco-report-decjanfeb2015/bco-report-decjanfeb2015.pdf)
+  and had some of our recent accomplishments promoted via a [blog
+  post](https://blog.bitcoinfoundation.org/how-to-help-bitcoin-users-in-just-a-few-hours/)
+  for the Bitcoin Foundation.
+
+* Corresponded with a half dozen potential volunteers for the wallet
+  section, and held a polite discussion about the future of the wallet
+  page with several stakeholders in issue #277.
+
+Next week's goals: finish up README move/rewrite to help make
+volunteering easier, continue searching for new wallet volunteers,
+finish new dev docs glossary. Also, if possible, look into making build
+system use `bundler` for all builds in a reasonably secure way.
+
 ### 2014-02-21 to 2014-02-27
 
 *By interim maintainer Dave Harding, <dave@dtrt.org>*
