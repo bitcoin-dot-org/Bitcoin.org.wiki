@@ -3,6 +3,31 @@ accomplished by the current Bitcoin.org maintainer.
 New reports are normally add at end of day Friday.  Old reports may be
 edited to add PR/issue numbers when they become available.
 
+## 2014-03-06 to 2014-03-13
+
+*By interim maintainer Dave Harding, <dave@dtrt.org>*
+
+This week's goals: finish up README move/rewrite to help make
+volunteering easier, continue searching for new wallet volunteers,
+finish new dev docs glossary. Also, if possible, look into making build
+system use `bundler` for all builds in a reasonably secure way.
+
+| Hours | PR/Issue | Description |
+|-------|----------|-------------|
+| 14.4  | None yet | Write new glossary entries (finished; not yet edited/proofread)
+| 4.9   | None yet | Add extra search capabilities to glossary search; also started creating new QA tests that encompass the glossary (see html proof below)
+| 1.6   | None yet | Wrote code to use Ruby html proof to validate internal links
+| 20.9  | **Total** | **Total maintainer time spent this week**
+
+Some accomplishments:
+
+* None this week.  However, I can't wait to show off the new glossary and search features.
+
+Next week's goals: finish and PR the glossary/search features; finish
+and PR the html proofer code; check and merge the updated Russian
+translation
+
+
 ### 2014-02-28 to 2014-03-06
 
 *By interim maintainer Dave Harding, <dave@dtrt.org>*
