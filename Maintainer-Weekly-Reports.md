@@ -3,6 +3,27 @@ accomplished by the current Bitcoin.org maintainer.
 New reports are normally add at end of day Friday.  Old reports may be
 edited to add PR/issue numbers when they become available.
 
+## 2014-03-14 to 2014-03-20
+
+*By interim maintainer Dave Harding, <dave@dtrt.org>*
+
+This week's goals: finish and PR the glossary/search features; finish
+and PR the html proofer code; check and merge the updated Russian
+translation
+
+| Hours | PR/Issue | Description |
+|-------|----------|-------------|
+| 17.8  | 793      | New glossary page
+| 2.9   | 789      | Merge HTML proofer commit, wrestle with build server
+| 1.8   | None     | Try to figure out translations
+| 1.4   | None yet | Work on producing an ebook format of devguide
+| 1.1   | 787      | Review and merge Russian translation
+| **25.0**  | **Total** | **Total maintainer time spent this week**
+
+Next week's goals: finish producing rough ebook as requested on mailing
+list, work on site build backend, start writing op code documentation as
+outlined in recent quarterly report.
+
 ## 2014-03-06 to 2014-03-13
 
 *By interim maintainer Dave Harding, <dave@dtrt.org>*
@@ -14,9 +35,9 @@ system use `bundler` for all builds in a reasonably secure way.
 
 | Hours | PR/Issue | Description |
 |-------|----------|-------------|
-| 14.4  | None yet | Write new glossary entries (finished; not yet edited/proofread)
-| 4.9   | None yet | Add extra search capabilities to glossary search; also started creating new QA tests that encompass the glossary (see html proof below)
-| 1.6   | None yet | Wrote code to use Ruby html proof to validate internal links
+| 14.4  | 793 | Write new glossary entries (finished; not yet edited/proofread)
+| 4.9   | 793 | Add extra search capabilities to glossary search; also started creating new QA tests that encompass the glossary (see html proof below)
+| 1.6   | 789 | Wrote code to use Ruby html proof to validate internal links
 | 20.9  | **Total** | **Total maintainer time spent this week**
 
 Some accomplishments:
@@ -40,7 +61,7 @@ builds in a reasonably secure way.
 
 | Hours | PR/Issue | Description |
 |-------|----------|-------------|
-| 12.4  | None yet | Code YAML-based glossary and autocrossref link generator (status: coding complete, unless bugs are discovered; currently converting old autoxref links to glossary entries)
+| 12.4  | 793 | Code YAML-based glossary and autocrossref link generator (status: coding complete, unless bugs are discovered; currently converting old autoxref links to glossary entries)
 | 8.7   | 277      | (Open) Discuss removing web/cloud wallets (time includes replying to private emails)
 | 5.0   | None     | Finish writing quarterly site report for Bitcoin Foundation ([completed report PDF](https://github.com/harding/meta.bitcoin.org/raw/master/reports/bco-report-decjanfeb2015/bco-report-decjanfeb2015.pdf))
 | 2.0   | 778      | (Open) Find new wallet volunteers (time includes posting on Reddit [here](http://www.reddit.com/r/Bitcoin/comments/2y3xvc/bitcoinorg_volunteer_needed_for_wallet_reviews/cp62rqc) and replying to private email
