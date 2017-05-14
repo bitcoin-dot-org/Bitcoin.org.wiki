@@ -29,9 +29,9 @@ Finally, readers are expected to be motivated to learn, so they do not need to b
 
 To make this document easier to read, text inside code blocks should be modified as follows:
 
-**Shortening strings**: Inside a string, bracket-elipse-bracket indicates a range of consecutive non-whitespace characters were omitted. For example, the hash of an empty string is e3b0[...]b855.
+**Shortening strings**: Inside a string, bracket-ellipsis-bracket indicates a range of consecutive non-whitespace characters were omitted. For example, the hash of an empty string is e3b0[...]b855.
 
-**Shortening lists**: On a line by itself, bracket-elipse-bracket indicates a range of consecutive lines were omitted. For example:
+**Shortening lists**: On a line by itself, bracket-ellipsis-bracket indicates a range of consecutive lines were omitted. For example:
 
 ~~~
 $ seq 1 5
