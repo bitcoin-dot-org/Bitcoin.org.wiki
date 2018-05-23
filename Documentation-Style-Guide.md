@@ -23,8 +23,6 @@ should be emphasized.
 
 Finally, readers are expected to be motivated to learn, so they do not need to be entertained or otherwise motivated to keep reading; it is enough to give them the facts as quickly as possible.
 
-*References:* The audience description was [discussed on the mailing list](https://groups.google.com/forum/#!topic/bitcoin-documentation/usWfAprZjwA).
-
 ## Code formatting
 
 To make this document easier to read, text inside code blocks should be modified as follows:
