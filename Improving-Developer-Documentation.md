@@ -1,4 +1,4 @@
-## Developer Documentation
+# Developer Documentation
 
 Most parts of the documentation can be found in the
 [_includes](https://github.com/bitcoin-dot-org/bitcoin.org/tree/master/_includes)
