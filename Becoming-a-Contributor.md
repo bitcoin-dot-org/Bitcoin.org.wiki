@@ -1,4 +1,4 @@
-## Become a Contributor
+## Contributing
 
 Here are some ways you can help:
 
