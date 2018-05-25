@@ -1,4 +1,4 @@
-# Developer Documentation
+## Developer Documentation
 
 Most parts of the documentation can be found in the
 [_includes](https://github.com/bitcoin-dot-org/bitcoin.org/tree/master/_includes)
@@ -35,7 +35,7 @@ You can add new search terms or categories directly to the `devsearches`
 array in `_config.yaml`.  Comments in that file should provide full
 documentation.
 
-# Style Guide
+## Style Guide
 
 This style guide helps keep the Bitcoin.org developer documentation
 consistent. It is a series of guidelines, with some parts being
@@ -47,7 +47,7 @@ For all style matters not explicitly covered in this guide, the authority is the
 [Wikipedia Manual Of
 Style](http://en.wikipedia.org/wiki/Wikipedia%3aManual_of_Style).
 
-## Audience Description
+### Audience Description
 
 Readers will primarily use this guide to build applications that use Bitcoin transactions. Therefore, the reader knows at least one full-featured programming language fairly well, including standard programming jargon, and will have received and sent at least one Bitcoin transaction using a common wallet application.
 
@@ -62,7 +62,7 @@ should be emphasized.
 
 Finally, readers are expected to be motivated to learn, so they do not need to be entertained or otherwise motivated to keep reading; it is enough to give them the facts as quickly as possible.
 
-## Code formatting
+### Code formatting
 
 To make this document easier to read, text inside code blocks should be modified as follows:
 
@@ -117,9 +117,9 @@ request](https://github.com/saivann/bitcoin.org/pull/11).  Placing code
 before descriptions was discussed in another [old pull
 request](https://github.com/saivann/bitcoin.org/pull/74).
 
-## Style
+### Style
 
-### Capitalization In Headings, Subheads, Captions, And Abbreviation Expansions
+#### Capitalization In Headings, Subheads, Captions, And Abbreviation Expansions
 
 The first letter of each word in headings, subheadings, captions, and
 abbreviation expansions should be capitalized---this includes
@@ -136,13 +136,13 @@ request #589](https://github.com/bitcoin/bitcoin.org/pull/589#discussion-diff-18
 but a real discussion should be held about changing this before any
 major revision of the docs.
 
-### First Paragraphs
+#### First Paragraphs
 
 The first paragraph of an header-level-2 (h2) section in the developer
 guide should briefly describe the topic.  Subsections do not need to
 follow this format, but it wouldn't hurt.
 
-### Linking
+#### Linking
 
 All links should use Markdown-style reference links, with the reference
 definition being placed in the `_includes/references.md` file.  For
@@ -166,7 +166,7 @@ chain][]{:#term-block-chain}{:.term}`.  The link must also be added to
 the references.md file using the above syntax and to the
 _autocrossref.yaml file using the style described therewithin.
 
-### Hex
+#### Hex
 
 Hexadecimal byte strings should always be prefixed by "0x" and should be
 in lowercase.  They should otherwise be treated like regular words, such
@@ -181,14 +181,14 @@ Exception: program output or input should be in whatever format the
 program uses.
 
 
-### References
+#### References
 
 **Internal Figures**: Figures included within the text shall be referred to by their relative position.  This is so the inclusion of a new figure, or the deletion of an old figure, does not force the re-numbering of all other figures and figure references.
 
 * *The figure above shows the block chain*.
 * *~~Figure 1 shows the block chain~~*.
 
-### Default Unit Of Value: Satoshis
+#### Default Unit Of Value: Satoshis
 
 Satoshis are the default unit of value.
 
@@ -196,7 +196,7 @@ Satoshis are the default unit of value.
 * *~~I sent him bitcoins.~~*
 
 *References:* this was discussed in depth in [an old issue](https://github.com/saivann/bitcoin.org/issues/20).
-
+#
 ### Punctuation
 
 **Compound adjectives (hyphenation)**: Hyphenate them, unless the first part is an adverb (ending in "-ly", for example).
@@ -223,15 +223,15 @@ be written without any surrounding spaces.
   space after a period." ---Farhad Manjoo, Slate,
   http://www.slate.com/articles/technology/technology/2011/01/space_invaders.html
 
-### CamelCase Terms
+#### CamelCase Terms
 
 Within regular text, treat camelCase terms as common nouns by using a lowercase first letter when not at the start of a sentence.  If used in literal code, use uppercase `CamelCase` as appropriate.
 
 We do not have a rule for when to use a camelCase term or when to break apart the camel case into separate words.
 
-## Glossary
+### Glossary
 
-### Bitcoin 
+#### Bitcoin 
 
 1. Not capitalized when referring to value or currency. (But satoshi
 should be used instead---see Default Unit Of Value section above.)  Follow the same rules as for "dollar" and "yen".
@@ -248,7 +248,7 @@ should be used instead---see Default Unit Of Value section above.)  Follow the s
 4. Refers only to a specific cryptocurrency. Never use it to refer to other cryptocurrencies, e.g. Litecoin, Dogecoin, etc..
    * *~~My favorite bitcoin is Primecoin~~*.
 
-### Block chain
+#### Block chain
 
 Two words. Ordinary capitalization.
 
@@ -259,14 +259,14 @@ Two words. Ordinary capitalization.
 [bitcoin-documentation mailing list
 thread](https://groups.google.com/forum/#!topic/bitcoin-documentation/D9aqm8uDQG0).
 
-### Bloom Filter
+#### Bloom Filter
 
 Although named after Burton Howard Bloom, bloom filter shall be treated as a common noun.
 
 * *Filterload loads a bloom filter.*
 * *~~Filteradd adds a data element to a Bloom filter.~~*
 
-### Change [output|transaction]
+#### Change [output|transaction]
 
 When referring to the part of a transaction input which is returned to the spender, “change”, try to use it with a clarifying modifier (as seen in the examples below) so the word doesn’t get confused with the regular English verb and noun words, change.
 
@@ -274,7 +274,7 @@ When referring to the part of a transaction input which is returned to the spend
 * *Always use a new public key for your change output*.
 * *You can resend change back to the same address*.
 
-### Coinbase Transaction (Not Generation Transaction)
+#### Coinbase Transaction (Not Generation Transaction)
 
 Use "coinbase transaction" instead of "generation transaction" to describe the first transaction in a block.
 
@@ -283,17 +283,17 @@ Use "coinbase transaction" instead of "generation transaction" to describe the f
 
 *References:* 10 March 2014 email discussion between @saivann, @tgeller, @mikehearn, and @harding prior to bitcoin-documentation mailing list, and a later discussion on [pull #589](https://github.com/bitcoin/bitcoin.org/pull/589#discussion_r18310622).
 
-### Key pair
+#### Key pair
 
 Two words.  Ordinary capitalization.
 
 * *A private key and a public are the two parts of a key pair*.
 
-### Merkle Block
+#### Merkle Block
 
 Two words when not the name of the `merkleblock` message.
 
-### Merkle [Tree|Root|Leaf|Branch|Link]
+#### Merkle [Tree|Root|Leaf|Branch|Link]
 
 Although named after Ralph Merkle, merkle tree elements are treated as common nouns.
 
@@ -301,18 +301,18 @@ Although named after Ralph Merkle, merkle tree elements are treated as common no
 
 *References:* discussed on [pull #589](https://github.com/bitcoin/bitcoin.org/pull/589#discussion-diff-18305822)
 
-### Money
+#### Money
 
 Avoid using “money” when referring to bitcoin.  Use “bitcoin,” “millibit,” “satoshi,” or some other sub-bitcoin unit instead. 
 
 * *Bitcoin transactions send ~~money~~ satoshis*.
 
 
-### PaymentRequest, PaymentDetails, Payment, PaymentACK
+#### PaymentRequest, PaymentDetails, Payment, PaymentACK
 
 Messages belonging to the payment protocol.  Should always be capitalized and single words with camelCase as necessary.  When not too distracting, they should be followed by the word "message", as in "PaymentRequest message".  In particular, "Payment" should almost always be followed by "message" to disambiguate it from generic payments.
 
-### Pubkey, Signature, And Redeem Scripts
+#### Pubkey, Signature, And Redeem Scripts
 
 The various script parts of transactions.  Pubkey is capitalized as a
 regular common noun (i.e., the K is not capitalized)---exception, when
@@ -324,7 +324,7 @@ used in an abbreviation (i.e. P2PKH means Pay-To-PubKey-Hash).
 
 *References:* extensively discussed in pulls [#563](https://github.com/bitcoin/bitcoin.org/pull/563) and [#566](https://github.com/bitcoin/bitcoin.org/pull/566).
 
-### Stale Block (Not Orphan Or Orphan Block)
+#### Stale Block (Not Orphan Or Orphan Block)
 
 Blocks which are not part of the most difficult (best) block chain shall be called stale blocks to avoid confusion with true orphan blocks that don't have a known parent block.  Accordingly, forms of "orphan" shall not be used as a verb.
 
@@ -334,7 +334,7 @@ Blocks which are not part of the most difficult (best) block chain shall be call
 
 *References:* discussed on [pull #589](https://github.com/bitcoin/bitcoin.org/pull/589#discussion_r18310486).
 
-### Standard Transaction & IsStandard()
+#### Standard Transaction & IsStandard()
 
 A transaction which passes the Bitcoin Core IsStandard() test, indicating that it will be relayed or mined by default peers and miners.  Mainly Pay-To-PubkeyHash (P2PH) and Pay-To-ScriptHash (P2SH) transaction types.  Does not include genesis transactions.
 IsStandard() always begins with a capital I, and always includes the
@@ -343,14 +343,14 @@ trailing parenthensis.
 * *The first standard transaction appeared in block 170*.
 * *It passed the IsStandard() checks.*
 
-### Timestamp
+#### Timestamp
 
 One word. Ordinary capitalization. Noun, but can be turned into a verb (timestamp, timestamped, timestamping...).
 
 * *The timestamp showed that Gupta's transaction occurred before Smith's*.
 * *The block chain provides a timestamped record of all confirmed transactions*.
 
-## Images
+### Images
 
 Information about creating or changing illustrations can be found in
 [the image
