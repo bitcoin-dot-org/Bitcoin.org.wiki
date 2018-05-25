@@ -12,7 +12,7 @@ list](https://github.com/bitcoin-dot-org/bitcoin.org/wiki/Documentation-TODO).
 You are also welcome if you want to assign yourself to any task.
 
 **Style Guide**: For better consistency, the [style
-guide](https://github.com/bitcoin-dot-org/bitcoin.org/wiki/Documentation-Style-Guide)
+guide](https://github.com/bitcoin-dot-org/bitcoin.org/wiki/Improving-Developer-Documentation#style-guide)
 can be used as a reference for terminology, style and formatting. Suggested
 changes can also be submitted to this guide to keep it up to date.
 
