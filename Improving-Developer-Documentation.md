@@ -8,7 +8,7 @@ on GitHub.
 
 **TODO List**: New content and suggestions for improvements can be submitted
 to the [TODO
-list](https://github.com/bitcoin-dot-org/bitcoin.org/wiki/Documentation-TODO).
+list](https://github.com/bitcoin-dot-org/bitcoin.org/wiki/Improving-Developer-Documentation#todo).
 You are also welcome if you want to assign yourself to any task.
 
 **Style Guide**: For better consistency, the [style
