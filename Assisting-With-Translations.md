@@ -1,6 +1,4 @@
-## Translations
-
-### How To Translate
+## How To Translate
 
 You can join a translation team on
 [Transifex](https://www.transifex.com/projects/p/bitcoinorg/) and start
@@ -16,7 +14,7 @@ translating or improving existing translations.
 * **In doubt, please contact coordinators on Transifex. That'll be much
   appreciated.**
 
-### Import Translations
+## Import Translations
 
 **Update translations**: You can update the relevant language file in
 \_translations/ and from the root of the git repository run
@@ -28,7 +26,7 @@ needs to be moved, please add [redirections](https://github.com/bitcoin-dot-org/
 \_translations and add the language in \_config.yml in the right display order
 for the language bar. Make sure to review all pages and check all links.
 
-### Update English Strings
+## Update English Strings
 
 Any change in the English text can be done through a pull request on GitHub. If
 your changes affect the HTML layout of a page, you should apply fallback HTML
