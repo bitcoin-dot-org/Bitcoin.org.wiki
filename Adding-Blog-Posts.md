@@ -1,4 +1,4 @@
-## Blog Posts
+# Blog Posts
 
 Posts for the [Bitcoin.org Site Blog](https://bitcoin.org/en/blog) should be 
 added to the `_posts` directory with the naming convention:
