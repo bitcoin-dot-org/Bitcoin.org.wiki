@@ -1,5 +1,3 @@
-## Adding Events, Release Notes and Alerts
-
 ### Events
 
 Events added to Bitcoin.org should have clear agendas that relate to Bitcoin
