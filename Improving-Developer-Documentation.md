@@ -6,7 +6,7 @@ request](https://github.com/bitcoin-dot-org/developer.bitcoin.org/compare).
 
 ## How to contribute
 
-The [developer.bitcoin.org repo](https://github.com/bitcoin-dot-org/developer.bitcoin.org/) hosts the sources for the Bitcoin developer documentation. One of the easiest ways to get started contributing is by rereading the site and looking for inconsistencies in terminology, style, etc., and also in any illustrations.
+The [developer.bitcoin.org repo](https://github.com/bitcoin-dot-org/developer.bitcoin.org/) hosts the sources for the developer documentation. One of the easiest ways to get started contributing is by rereading the site and looking for inconsistencies in terminology, style, etc., and also in any illustrations.
 
 Prior to contributing, please review the [style
 guide](https://github.com/bitcoin-dot-org/developer.bitcoin.org/tree/master/docs/style-guide.md).
