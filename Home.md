@@ -1,6 +1,6 @@
 # Welcome to Bitcoin.org's Wiki
 
-Current Build Status: ![Build Status](https://travis-ci.org/bitcoin-dot-org/bitcoin.org.svg?branch=master)
+Current Build Status: ![Build Status](https://app.travis-ci.com/bitcoin-dot-org/bitcoin.org.svg?branch=master)
 
 Live site: [Bitcoin.org](https://bitcoin.org)
 
@@ -35,4 +35,4 @@ Participation in this project is subject to a [Code of Conduct](https://github.c
 Bitcoin.org is community supported: [3FkenCiXpSLqD8L79intRNXUgjRoH9sjXa](bitcoin:3FkenCiXpSLqD8L79intRNXUgjRoH9sjXa)
 
 ### Questions?
-Please contact Will Binns ([will@bitcoin.org](mailto:will@bitcoin.org)) if you need help.
+Please [open an issue](https://github.com/bitcoin-dot-org/bitcoin.org/issues/new) on GitHub if you need help.

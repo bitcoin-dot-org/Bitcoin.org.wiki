@@ -53,5 +53,4 @@ This project, developer.bitcoin.org, is community supported:
 
 ## Questions?
 
-Please contact Will Binns ([will@bitcoin.org](mailto:will@bitcoin.org)) if you
-need help.
+Please [open an issue](https://github.com/bitcoin-dot-org/developer.bitcoin.org/issues) on GitHub if you need help.

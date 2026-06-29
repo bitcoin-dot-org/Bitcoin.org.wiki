@@ -1,4 +1,6 @@
-## Events
+## Adding Events, Release Notes and Alerts
+
+### Events
 
 Events added to Bitcoin.org should have clear agendas that relate to Bitcoin
 in some way - e.g. it being used as a currency, harnessing its technology,
@@ -19,7 +21,7 @@ this format:
   link: "http://texasbitcoinconference.com/"
 ```
 
-## Release Notes
+### Release Notes
 
 To create a new Bitcoin Core release, create a new file in the
 `_releases/` directory. Any file name ending in `.md` is fine, but we
@@ -162,14 +164,14 @@ release, CC them instead.  If you don't know who is responsible, ask in
     worry about this too much; we can always upload updated release
     notes after the release.)
 
-## Alerts
+### Alerts
 
 1. [Who to contact](#who-to-contact)
 2. [Basic alert](#basic-alert) (emergency fast instructions)
 3. [Detailed alert](#detailed-alert)
 4. [Clearing an alert](#clearing-an-alert)
 
-### Who to Contact
+#### Who to Contact
 
 The following people can publish alerts on Bitcoin.org.  Their email
 addresses are on the linked GitHub profiles.
@@ -179,7 +181,7 @@ addresses are on the linked GitHub profiles.
   Freenode
 - Theymos, [@theymos](https://github.com/theymos), theymos on Freenode
 
-### Basic Alert
+#### Basic Alert
 
 1. Open your editor on a file named `_alerts/YYYY-MM-DD-short-title.md`
    (the alert will appear as
@@ -241,7 +243,7 @@ certain software:
 
 - Proceed to the next section to improve the alert.
 
-### Detailed Alert
+#### Detailed Alert
 
 In addition to providing more information about how users should respond
 to the situation, you can enhance the alert in several ways described
@@ -284,7 +286,7 @@ You may also want to create a page on the Wiki to allow anyone to
 provide additional information.  If you do so, link to it from the
 alert.
 
-### Clearing An Alert
+#### Clearing An Alert
 
 To stop advertising an alert on every Bitcoin.org page, change the YAML
 header field `active` to *false*:
